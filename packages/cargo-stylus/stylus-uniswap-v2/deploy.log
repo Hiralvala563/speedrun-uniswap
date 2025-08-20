@@ -1,0 +1,81 @@
+Checking for wasm32-unknown-unknown target...
+Checking connection to Arbitrum Sepolia...
+Connected to Arbitrum Sepolia!
+Deployer address: 0xBb4c2baB6B2de45F9CC7Ab41087b730Eaa4adE31
+Deploying first ERC20 token contract (Token0) to Arbitrum Sepolia...
+Token0 contract deployed at address: 0x0f28abd9a35f744f29e5245ea8d13066a61d64fe
+Token0 transaction hash: 0xdb5e19fd677054401956a3f85670b27a3c0d62f4423f4c6037a1a21375be470d
+Deploying second ERC20 token contract (Token1) to Arbitrum Sepolia...
+Token1 contract deployed at address: 0x6afab322df91ce983db0ec4ea4fedd63a64acfe0
+Token1 transaction hash: 0xe4aa27bc1f01e109b34333770922834b541efd90dac0c2698a17f7986650b946
+Minting tokens for testing...
+
+blockHash            0x7085da66682bd9dfc21a2b2dc5515049bc7d6b3abea3f6652b0b040a946bf466
+blockNumber          185914219
+contractAddress      
+cumulativeGasUsed    578033
+effectiveGasPrice    100000000
+from                 0xBb4c2baB6B2de45F9CC7Ab41087b730Eaa4adE31
+gasUsed              73877
+logs                 [{"address":"0x0f28abd9a35f744f29e5245ea8d13066a61d64fe","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x0000000000000000000000000000000000000000000000000000000000000000","0x000000000000000000000000bb4c2bab6b2de45f9cc7ab41087b730eaa4ade31"],"data":"0x00000000000000000000000000000000000000000000003635c9adc5dea00000","blockHash":"0x7085da66682bd9dfc21a2b2dc5515049bc7d6b3abea3f6652b0b040a946bf466","blockNumber":"0xb14d36b","transactionHash":"0xcecfc52df31cb42af6adaea00bdbfb546d81d257c49b87a403f6c8a9ce275ee5","transactionIndex":"0x4","logIndex":"0x7","removed":false}]
+logsBloom            0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000200002001000000000008000000000000000001000000100000000000000000000000000000000000000000000
+blockHash            0x7085da66682bd9dfc21a2b2dc5515049bc7d6b3abea3f6652b0b040a946bf466
+blockNumber          185914219
+contractAddress      
+cumulativeGasUsed    578033
+effectiveGasPrice    100000000
+from                 0xBb4c2baB6B2de45F9CC7Ab41087b730Eaa4adE31
+gasUsed              73877
+logs                 [{"address":"0x0f28abd9a35f744f29e5245ea8d13066a61d64fe","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x0000000000000000000000000000000000000000000000000000000000000000","0x000000000000000000000000bb4c2bab6b2de45f9cc7ab41087b730eaa4ade31"],"data":"0x0000
+blockHash            0x82c14fdcba539bc8dff48b40671b18369311ab3c919cc50ded9ccaf76d6108b2
+blockNumber          185914231
+contractAddress      
+cumulativeGasUsed    306800
+effectiveGasPrice    100000000
+from                 0xBb4c2baB6B2de45F9CC7Ab41087b730Eaa4adE31
+gasUsed              73877
+logs                 [{"address":"0x6afab322df91ce983db0ec4ea4fedd63a64acfe0","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x0000000000000000000000000000000000000000000000000000000000000000","0x000000000000000000000000bb4c2bab6b2de45f9cc7ab41087b730eaa4ade31"],"data":"0x00000000000000000000000000000000000000000000003635c9adc5dea00000","blockHash":"0x82c14fdcba539bc8dff48b40671b18369311ab3c919cc50ded9ccaf76d6108b2","blockNumber":"0xb14d377","transactionHash":"0xbd4611a36d51eb3a6325634d21250032167248b8dfdee4e20cbd3d8a838a6fdf","transactionIndex":"0x3","logIndex":"0x8","removed":false}]
+logsBloom            0x000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000200000001000000000008000000000000000000000000100000000000000000000000000000000000000000000
+blockHash            0x82c14fdcba539bc8dff48b40671b18369311ab3c919cc50ded9ccaf76d6108b2
+blockNumber          185914231
+contractAddress      
+cumulativeGasUsed    306800
+effectiveGasPrice    100000000
+from                 0xBb4c2baB6B2de45F9CC7Ab41087b730Eaa4adE31
+gasUsed              73877
+logs                 [{"address":"0x6afab322df91ce983db0ec4ea4fedd63a64acfe0","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x0000000000000000000000000000000000000000000000000000000000000000","0x000000000000000000000000bb4c2bab6b2de45f9cc7ab41087b730eaa4ade31"],"data":"0x0000Tokens minted to deployer address.
+Deploying the Uniswap V2 contract to Arbitrum Sepolia using cargo stylus...
+Uniswap V2 contract deployed successfully!
+Transaction hash: 0x41b58b50386065782029a0b9cd8c76ce9c1cb8b1a8b28b587fb38dde8e8db116
+Uniswap V2 contract address: 0x92afdefaa580ca173f0fb2a5814121e0205b2477
+Deployment info saved to build/stylus-deployment-info.json
+Deployment completed successfully on Arbitrum Sepolia!
+Summary of deployed contracts:
+- Token0: 0x0f28abd9a35f744f29e5245ea8d13066a61d64fe
+- Token1: 0x6afab322df91ce983db0ec4ea4fedd63a64acfe0
+- Uniswap V2: 0x92afdefaa580ca173f0fb2a5814121e0205b2477
+0000000000000000000000040000000000000000000000000000000000000000000000000000000400000000000000000000000000000002000080000000000000000000400000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000
+root                 
+status               1 (success)
+transactionHash      0xbd4611a36d51eb3a6325634d21250032167248b8dfdee4e20cbd3d8a838a6fdf
+transactionIndex     3
+type                 2
+blobGasPrice         
+blobGasUsed          
+to                   0x6aFAB322Df91Ce983DB0eC4EA4FEDD63a64ACFE0
+gasUsedForL1         1566
+l1BlockNumber        9025713
+timeboosted          false
+
+Tokens minted to deployer address.
+Deploying the Uniswap V2 contract to Arbitrum Sepolia using cargo stylus...
+Uniswap V2 contract deployed successfully!
+Transaction hash: 0x41b58b50386065782029a0b9cd8c76ce9c1cb8b1a8b28b587fb38dde8e8db116
+Uniswap V2 contract address: 0x92afdefaa580ca173f0fb2a5814121e0205b2477
+Deployment info saved to build/stylus-deployment-info.json
+Deployment completed successfully on Arbitrum Sepolia!
+Summary of deployed contracts:
+- Token0: 0x0f28abd9a35f744f29e5245ea8d13066a61d64fe
+- Token1: 0x6afab322df91ce983db0ec4ea4fedd63a64acfe0
+- Uniswap V2: 0x92afdefaa580ca173f0fb2a5814121e0205b2477
+Deployment completed successfully!
